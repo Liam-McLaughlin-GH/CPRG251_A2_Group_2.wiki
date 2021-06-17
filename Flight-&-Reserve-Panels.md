@@ -1,0 +1,1 @@
+Two panels that keep track of everything.
